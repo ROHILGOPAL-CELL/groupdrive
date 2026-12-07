@@ -1,0 +1,16 @@
+{
+  "name": "groupdrive-monorepo",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev:web": "pnpm --filter @groupdrive/web dev",
+    "dev:mobile": "pnpm --filter @groupdrive/mobile start",
+    "build:web": "pnpm --filter @groupdrive/web build",
+    "build:mobile-web": "pnpm --filter @groupdrive/mobile build:web",
+    "test": "pnpm --filter @groupdrive/shared test",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
